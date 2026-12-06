@@ -1,5 +1,5 @@
 """Operations for the night patrol, survey desk and rider client."""
-from domain import advice, contracts, online, samples, stops
+from domain import advice, contracts, online, samples, stops, water_advice
 
 ADMIN = {"admin"}
 FIELD = {"admin", "operator"}
@@ -23,10 +23,11 @@ OPERATIONS = {
     "warm-route": (online.warm, FIELD),
     "ride-advice": (advice.route_advice, RIDER),
     "arrival-advice": (advice.arrival_advice, RIDER),
+    "water-advice": (water_advice.water_advice, RIDER),
     "compare-clients": (advice.compare, FIELD),
 }
 NO_REPLAY = {"stop-ledger","survey-evidence","show-contract","read-features","freshness-desk","ride-advice","compare-clients",
-             "survey-report","warm-route","arrival-advice"}
+             "survey-report","warm-route","arrival-advice","water-advice"}
 
 
 def worker_once(conn):
