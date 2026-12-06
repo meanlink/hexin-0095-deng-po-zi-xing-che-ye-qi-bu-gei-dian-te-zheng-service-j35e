@@ -1,0 +1,10 @@
+[
+  {"stop":"PINE-SLUICE","title":"Pine Sluice water bay","corridor":"EAST-LEVEE","at_m":1320,
+   "off_path_m":30,"reach":"both","staff_dusk":false,"water":true},
+  {"stop":"WREN-PATROL","title":"Wren trail steward cabin","corridor":"EAST-LEVEE","at_m":1700,
+   "off_path_m":70,"reach":"outbound","staff_dusk":true,"water":true},
+  {"stop":"HILL-ECHO","title":"Echo upper bench","corridor":"EAST-LEVEE","at_m":2150,
+   "off_path_m":80,"reach":"outbound","staff_dusk":false,"water":false},
+  {"stop":"OLD-TOW","title":"Old Towpath kiosk","corridor":"EAST-LEVEE","at_m":620,
+   "off_path_m":15,"reach":"inbound","staff_dusk":true,"water":false}
+]

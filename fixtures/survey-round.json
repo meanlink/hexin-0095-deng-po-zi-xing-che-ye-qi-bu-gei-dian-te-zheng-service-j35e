@@ -1,0 +1,14 @@
+[
+  {"device":"LUX-RANGER","partner":"NIGHT-PATROL","stop":"PINE-SLUICE","sequence":1401,
+    "measured":"2030-10-10T19:00:00+08:00","value":27000,"unit":"millilux"},
+  {"device":"GRADE-ROVER","partner":"NIGHT-PATROL","stop":"PINE-SLUICE","sequence":510,
+    "measured":"2030-10-10T18:40:00+08:00","value":0.032,"unit":"ratio"},
+  {"device":"LUX-RANGER","partner":"NIGHT-PATROL","stop":"WREN-PATROL","sequence":1402,
+    "measured":"2030-10-10T05:00:00+08:00","value":40,"unit":"lux"},
+  {"device":"GRADE-ROVER","partner":"NIGHT-PATROL","stop":"WREN-PATROL","sequence":511,
+    "measured":"2030-10-10T18:20:00+08:00","value":1.7,"unit":"degree"},
+  {"device":"LUX-RANGER","partner":"NIGHT-PATROL","stop":"HILL-ECHO","sequence":1403,
+    "measured":"2030-10-10T19:00:00+08:00","value":4,"unit":"foot-candle"},
+  {"device":"GRADE-ROVER","partner":"NIGHT-PATROL","stop":"HILL-ECHO","sequence":512,
+    "measured":"2030-10-10T18:45:00+08:00","value":11,"unit":"%"}
+]
